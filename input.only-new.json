@@ -1,0 +1,13 @@
+{
+  "appIds": [
+    "com.spotify.music"
+  ],
+  "includeDetails": true,
+  "includeReviews": true,
+  "maxReviewsPerApp": 100,
+  "reviewsSort": "newest",
+  "maxResults": 200,
+  "reviewsSince": "2026-12-01",
+  "onlyNew": true,
+  "stateName": "spotify-reviews"
+}
