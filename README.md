@@ -6,6 +6,8 @@ It is built for product teams who read reviews after each release, researchers w
 
 **Where it runs:** [https://apify.com/graphphd/google-play-scraper](https://apify.com/graphphd/google-play-scraper) on the Apify platform. **Price:** $0.10 per 1,000 rows; the same on every Apify plan, and the free plan's monthly credit is enough for a first run. You pay for rows saved to the dataset, nothing else.
 
+**Availability (December 2026):** the Store page opens in mid-January 2027, because Apify lets a new account publish five Actors per month and the first five went ahead of this one. Until then the Actor runs by invitation: [open an issue](https://github.com/graph-lgtm/google-play-scraper/issues/new) with the email of your Apify account and I will share the Actor with you. The examples below work unchanged once you have access.
+
 This repository holds ready-to-run examples for calling the Actor from Python, Node.js, curl and a schedule, plus example inputs and a redacted sample of the output. The Actor's own documentation (every field, FAQ, limits) is on the Store page.
 
 ## Quick start
